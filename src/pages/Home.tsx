@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import CalendarBanner from "../components/CalendarBanner";
 
 const APP_URL = import.meta.env.VITE_APP_URL;
 
@@ -57,6 +58,7 @@ export default function Home() {
         </div>
       </section>
 
+      <CalendarBanner/>
       <section className="section">
         <div className="container">
           <div className="eyebrow center">The problem</div>
@@ -92,8 +94,8 @@ export default function Home() {
           <h2 className="center">Airhorn.events is already promoting real events.</h2>
           <div className="proof">
             <div className="stat"><strong>3</strong><span>MONTHS — CONCEPT → WORKING BETA</span></div>
-            <div className="stat"><strong>6</strong><span>PROMOTION PLATFORMS SUPPORTED TODAY</span></div>
-            <div className="stat"><strong>6</strong><span>BETA USERS AND GROWING</span></div>
+            <div className="stat"><strong>11</strong><span>PROMOTION PLATFORMS SUPPORTED TODAY</span></div>
+            <div className="stat"><strong>5</strong><span>BETA USERS AND GROWING</span></div>
           </div>
         </div>
       </section>

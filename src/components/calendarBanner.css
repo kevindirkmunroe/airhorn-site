@@ -1,0 +1,95 @@
+
+.calendarBanner {
+    background: linear-gradient(
+            120deg, #17212d, #243447
+    );
+    color: #ffffff;
+    padding: 32px 0;
+}
+
+.calendarBannerGrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 32px;
+}
+
+.calendarEyebrow {
+    color: #ffaa70;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 8px;
+}
+
+.calendarBannerContent h2 {
+    color: #ffffff;
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 0 0 10px;
+}
+
+.calendarBannerContent p {
+    color: #dce2e9;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 18px;
+}
+
+.calendarCategories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.calendarCategories span {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.calendarBannerActions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.calendarBanner .calendarBtn {
+    background: #e96729;
+    border: 1px solid #e96729;
+    color: #ffffff;
+    padding: 14px 24px;
+    font-weight: 600;
+    text-align: center;
+    transition: background 0.2s ease;
+}
+
+.calendarBanner .calendarBtn:hover {
+    background: #ce5420;
+    border-color: #ce5420;
+    color: #ffffff;
+}
+
+.calendarTagline {
+    color: #bbc5d0;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .calendarBannerGrid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        text-align: center;
+    }
+
+    .calendarCategories {
+        justify-content: center;
+    }
+
+    .calendarBannerActions {
+        align-items: stretch;
+    }
+}

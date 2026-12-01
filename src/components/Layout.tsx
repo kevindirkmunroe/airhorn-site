@@ -16,6 +16,14 @@ export default function Layout() {
             <NavLink to="/how-it-works">How it works</NavLink>
             <NavLink to="/platforms">Platforms</NavLink>
             <NavLink to="/pricing">Pricing & Services</NavLink>
+            <a
+                className="calendarNavLink"
+                href="https://calendar.airhorn.events"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+              Explore Events ↗
+            </a>
             <a className="btn primary" href={APP_URL}>Get Started / Sign In</a>
           </nav>
         </div>
